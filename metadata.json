@@ -1,0 +1,5 @@
+{
+  "name": "Waves Metrics",
+  "description": "A customizable performance calculator for Wakayama Waves to rank players based on weighted game results for contract negotiations.",
+  "requestFramePermissions": []
+}
